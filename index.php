@@ -195,9 +195,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <label for="niveau">Niveau en programmation *</label>
             <select id="niveau" name="niveau" required>
               <option value="">Sélectionnez votre niveau</option>
-              <option value="debutant" <?= (isset($_POST['niveau']) && $_POST['niveau'] === 'debutant') ? 'selected' : '' ?>>🌱 Débutant complet</option>
-              <option value="notions" <?= (isset($_POST['niveau']) && $_POST['niveau'] === 'notions') ? 'selected' : '' ?>>📚 Quelques notions</option>
-              <option value="intermediaire" <?= (isset($_POST['niveau']) && $_POST['niveau'] === 'intermediaire') ? 'selected' : '' ?>>💪 Intermédiaire</option>
+              <option value="debutant" <?= (isset($_POST['niveau']) && $_POST['niveau'] === 'debutant') ? 'selected' : '' ?>>Débutant complet</option>
+              <option value="notions" <?= (isset($_POST['niveau']) && $_POST['niveau'] === 'notions') ? 'selected' : '' ?>>Quelques notions</option>
+              <option value="intermediaire" <?= (isset($_POST['niveau']) && $_POST['niveau'] === 'intermediaire') ? 'selected' : '' ?>>Intermédiaire</option>
             </select>
           </div>
           
